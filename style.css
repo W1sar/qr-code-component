@@ -1,0 +1,32 @@
+body {
+    background-color: hsl(212, 45%, 89%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+.card {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px hsla(212, 45%, 89%, 0.5);
+    padding: 20px;
+    margin: 20px;
+    width: 320px;
+}
+h1 {
+    font-size: 22px;
+    color: hsl(218, 44%, 22%);
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 15px;
+    color: hsl(220, 15%, 55%);
+    padding: 0 10px;
+}
